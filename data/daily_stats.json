@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T07:54:53.627094+00:00",
- "new_today": 0,
- "total_reviews": 2105,
+ "generated_at": "2026-12-09T07:13:09.250987+00:00",
+ "new_today": 1,
+ "total_reviews": 2106,
  "failed_apps": [],
  "apps": {
   "1504835619": "蜜雪冰城",
@@ -9889,6 +9889,11 @@
     "n": 1,
     "neg": 1,
     "rating_sum": 1
+   },
+   "499819758": {
+    "n": 1,
+    "neg": 0,
+    "rating_sum": 5
    }
   }
  },
